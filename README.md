@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-DIJP880301MDFMRT09
+DIJP880301MDFMRT09
